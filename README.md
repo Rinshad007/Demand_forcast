@@ -299,6 +299,8 @@ GitHub: [Rinshad007](https://github.com/Rinshad007)
 
 **Project Repository:** [Demand_forcast](https://github.com/Rinshad007/Demand_forcast)
 
+**Live Demo :** https://demandforcast-app.streamlit.app/
+
 ---
 
 ⭐ If you find this project interesting, consider giving the repository a star!
