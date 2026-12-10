@@ -230,11 +230,24 @@ python -m venv venv
 
 Activate the environment:
 
-**Windows:**
+**Windows:(Command Prompt)**
 
 ```bash
 venv\Scripts\activate
 ```
+
+**Windows:(PowerShell)**
+
+```bash
+.\venv\Scripts\Activate.ps1
+```
+
+**Mac / Linux:**
+
+```bash
+source venv/bin/activate
+```
+
 
 ### 4. Install Dependencies
 
